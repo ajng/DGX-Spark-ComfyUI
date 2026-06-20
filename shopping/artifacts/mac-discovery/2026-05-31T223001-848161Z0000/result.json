@@ -1,0 +1,118 @@
+{
+  "watch": "Mac Local AI Discovery Digest",
+  "generatedAt": "2026-05-31T22:30:01.848161+00:00",
+  "configFile": "/home/albert/.openclaw/workspace/shopping/mac-discovery-sources.json",
+  "stateFile": "/home/albert/.openclaw/workspace/shopping/mac-discovery-state.json",
+  "summary": {
+    "checksRun": 9,
+    "itemCount": 113,
+    "leadCount": 0,
+    "newLeadCount": 0,
+    "failedFetchCount": 0
+  },
+  "checks": [
+    {
+      "sourceId": "slickdeals_mac_studio_m4_max_64",
+      "label": "Slickdeals: Mac Studio M4 Max 64GB",
+      "kind": "slickdeals_rss",
+      "url": "https://slickdeals.net/newsearch.php?searcharea=deals&searchin=first&q=Mac+Studio+M4+Max+64GB&rss=1",
+      "ok": true,
+      "statusCode": 200,
+      "finalUrl": "https://slickdeals.net/newsearch.php?searcharea=deals&searchin=first&q=Mac+Studio+M4+Max+64GB&rss=1",
+      "itemCount": 4,
+      "error": null
+    },
+    {
+      "sourceId": "slickdeals_mac_mini_m4_pro_48",
+      "label": "Slickdeals: Mac mini M4 Pro 48GB",
+      "kind": "slickdeals_rss",
+      "url": "https://slickdeals.net/newsearch.php?searcharea=deals&searchin=first&q=Mac+mini+M4+Pro+48GB&rss=1",
+      "ok": true,
+      "statusCode": 200,
+      "finalUrl": "https://slickdeals.net/newsearch.php?searcharea=deals&searchin=first&q=Mac+mini+M4+Pro+48GB&rss=1",
+      "itemCount": 2,
+      "error": null
+    },
+    {
+      "sourceId": "slickdeals_costco_mac_studio",
+      "label": "Slickdeals: Costco Mac Studio",
+      "kind": "slickdeals_rss",
+      "url": "https://slickdeals.net/newsearch.php?searcharea=deals&searchin=first&q=Costco+Mac+Studio+M4&rss=1",
+      "ok": true,
+      "statusCode": 200,
+      "finalUrl": "https://slickdeals.net/newsearch.php?searcharea=deals&searchin=first&q=Costco+Mac+Studio+M4&rss=1",
+      "itemCount": 4,
+      "error": null
+    },
+    {
+      "sourceId": "slickdeals_sams_mac_mini",
+      "label": "Slickdeals: Sam's Club Mac mini",
+      "kind": "slickdeals_rss",
+      "url": "https://slickdeals.net/newsearch.php?searcharea=deals&searchin=first&q=Sam%27s+Club+Mac+mini&rss=1",
+      "ok": true,
+      "statusCode": 200,
+      "finalUrl": "https://slickdeals.net/newsearch.php?searcharea=deals&searchin=first&q=Sam%27s+Club+Mac+mini&rss=1",
+      "itemCount": 25,
+      "error": null
+    },
+    {
+      "sourceId": "reddit_macstudio_m4_max_64",
+      "label": "Reddit r/MacStudio: M4 Max 64GB",
+      "kind": "reddit_rss",
+      "url": "https://www.reddit.com/r/MacStudio/search.rss?q=%22M4%20Max%22%2064GB&restrict_sr=1&sort=new&t=month",
+      "ok": true,
+      "statusCode": 200,
+      "finalUrl": "https://www.reddit.com/r/MacStudio/search.rss?q=%22M4%20Max%22%2064GB&restrict_sr=1&sort=new&t=month",
+      "itemCount": 7,
+      "error": null
+    },
+    {
+      "sourceId": "reddit_macmini_m4_pro_48",
+      "label": "Reddit r/macmini: M4 Pro 48GB",
+      "kind": "reddit_rss",
+      "url": "https://www.reddit.com/r/macmini/search.rss?q=%22M4%20Pro%22%2048GB&restrict_sr=1&sort=new&t=month",
+      "ok": true,
+      "statusCode": 200,
+      "finalUrl": "https://www.reddit.com/r/macmini/search.rss?q=%22M4%20Pro%22%2048GB&restrict_sr=1&sort=new&t=month",
+      "itemCount": 3,
+      "error": null
+    },
+    {
+      "sourceId": "reddit_buildapcsales_mac_studio",
+      "label": "Reddit r/buildapcsales: Mac Studio",
+      "kind": "reddit_rss",
+      "url": "https://www.reddit.com/r/buildapcsales/search.rss?q=Mac%20Studio%20M4%20Max&restrict_sr=1&sort=new&t=month",
+      "ok": true,
+      "statusCode": 200,
+      "finalUrl": "https://www.reddit.com/r/buildapcsales/search.rss?q=Mac%20Studio%20M4%20Max&restrict_sr=1&sort=new&t=month",
+      "itemCount": 0,
+      "error": null
+    },
+    {
+      "sourceId": "macrumors_all",
+      "label": "MacRumors feed",
+      "kind": "editorial_rss",
+      "url": "https://www.macrumors.com/macrumors.xml",
+      "ok": true,
+      "statusCode": 200,
+      "finalUrl": "http://feeds.macrumors.com/MacRumors-Front",
+      "itemCount": 20,
+      "error": null
+    },
+    {
+      "sourceId": "9to5toys_mac",
+      "label": "9to5Toys Mac deals feed",
+      "kind": "editorial_rss",
+      "url": "https://9to5toys.com/guides/mac/feed/",
+      "ok": true,
+      "statusCode": 200,
+      "finalUrl": "https://9to5toys.com/guides/mac/feed/",
+      "itemCount": 50,
+      "error": null
+    }
+  ],
+  "leads": [],
+  "newLeads": [],
+  "digestMessage": null,
+  "artifactDir": "/home/albert/.openclaw/workspace/shopping/artifacts/mac-discovery/2026-05-31T223001-848161Z0000"
+}

@@ -1,0 +1,57 @@
+{
+  "watch": "Retailer probe",
+  "generatedAt": "2026-05-31T17:10:07.332229+00:00",
+  "configFile": "/tmp/retailer-probe.json",
+  "stateFile": "/home/albert/.openclaw/workspace/shopping/apple-watch-state.json",
+  "summary": {
+    "checksRun": 3,
+    "candidateCount": 0,
+    "alertCount": 0,
+    "newAlertCount": 0,
+    "blockedCount": 2,
+    "failedFetchCount": 1
+  },
+  "checks": [
+    {
+      "sourceId": "adorama_studio_64_512",
+      "label": "Adorama Mac Studio M4 Max 16/40 64GB 512GB",
+      "kind": "retailer_product",
+      "url": "https://www.adorama.com/apple-mac-studio-early-2025-m4-max-m3-ultra-desktop/p/acz1cd0013x",
+      "ok": false,
+      "statusCode": 403,
+      "finalUrl": "https://www.adorama.com/apple-mac-studio-early-2025-m4-max-m3-ultra-desktop/p/acz1cd0013x",
+      "title": "Access to this page has been denied",
+      "blocked": false,
+      "error": "HTTP 403"
+    },
+    {
+      "sourceId": "cdw_mini_48_512",
+      "label": "CDW Mac mini M4 Pro 48GB 512GB",
+      "kind": "retailer_product",
+      "url": "https://www.cdw.com/product/apple-mac-mini-m4-pro-12-core-cpu-16-core-gpu-48-gb-ram-512-gb-ss/8131144",
+      "ok": true,
+      "statusCode": 200,
+      "finalUrl": "https://www.cdw.com/product/apple-mac-mini-m4-pro-12-core-cpu-16-core-gpu-48-gb-ram-512-gb-ss/8131144",
+      "title": "Apple Mac Mini - M4 Pro - 12-core CPU - 16-core GPU - 48 GB RAM - 512 GB SSD - Z1JV-2002326156 - Mini PCs - CDW.com",
+      "blocked": true,
+      "error": null
+    },
+    {
+      "sourceId": "cdw_studio_64_1tb",
+      "label": "CDW Mac Studio M4 Max 16/40 64GB 1TB",
+      "kind": "retailer_product",
+      "url": "https://www.cdw.com/product/apple-mac-studio-m4max-64-gb-ram-1-tb-ssd/8288076",
+      "ok": true,
+      "statusCode": 200,
+      "finalUrl": "https://www.cdw.com/product/apple-mac-studio-m4max-64-gb-ram-1-tb-ssd/8288076",
+      "title": "Apple Mac Studio - M4 Max - 16-core CPU - 40-core GPU - 64 GB RAM - 1 TB SSD - Z1CD-2002386864 - Towers - CDW.com",
+      "blocked": true,
+      "error": null
+    }
+  ],
+  "alerts": [],
+  "newAlerts": [],
+  "candidates": [],
+  "alertMessage": null,
+  "artifactDir": "/home/albert/.openclaw/workspace/shopping/artifacts/apple-watch/2026-05-31T171007-332229Z0000"
+}

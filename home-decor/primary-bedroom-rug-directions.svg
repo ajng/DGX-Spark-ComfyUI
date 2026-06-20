@@ -1,0 +1,110 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1100" viewBox="0 0 1600 1100">
+  <defs>
+    <style>
+      .title { font: 700 44px Arial, sans-serif; fill: #27312c; }
+      .sub { font: 400 24px Arial, sans-serif; fill: #5c635e; }
+      .panel-title { font: 700 28px Arial, sans-serif; fill: #26312c; }
+      .panel-copy { font: 400 19px Arial, sans-serif; fill: #4e5651; }
+      .tag { font: 700 16px Arial, sans-serif; fill: #536058; letter-spacing: .5px; }
+      .small { font: 400 16px Arial, sans-serif; fill: #626b65; }
+    </style>
+    <pattern id="brokenStripe" width="130" height="70" patternUnits="userSpaceOnUse">
+      <rect width="130" height="70" fill="#e7dfd1"/>
+      <rect x="10" y="15" width="82" height="5" rx="2" fill="#a89f91" opacity=".52"/>
+      <rect x="48" y="43" width="72" height="5" rx="2" fill="#807d78" opacity=".38"/>
+      <rect x="4" y="59" width="44" height="4" rx="2" fill="#b9b0a0" opacity=".42"/>
+    </pattern>
+    <pattern id="mcmGrid" width="110" height="110" patternUnits="userSpaceOnUse">
+      <rect width="110" height="110" fill="#e5ddce"/>
+      <path d="M0 55H110 M55 0V110" stroke="#5e645f" stroke-width="4" opacity=".5"/>
+      <circle cx="55" cy="55" r="22" fill="none" stroke="#b77754" stroke-width="4" opacity=".65"/>
+      <path d="M0 0L110 110" stroke="#8b9187" stroke-width="2" opacity=".25"/>
+    </pattern>
+    <pattern id="flatweave" width="52" height="52" patternUnits="userSpaceOnUse">
+      <rect width="52" height="52" fill="#cbbfae"/>
+      <path d="M0 10H52 M0 24H52 M0 38H52" stroke="#f0eadf" stroke-width="3" opacity=".4"/>
+      <path d="M8 0V52 M28 0V52 M48 0V52" stroke="#8c8c82" stroke-width="2" opacity=".28"/>
+    </pattern>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="8" stdDeviation="10" flood-color="#26312c" flood-opacity=".12"/>
+    </filter>
+  </defs>
+
+  <rect width="1600" height="1100" fill="#f6f3ed"/>
+  <rect y="0" width="1600" height="210" fill="#dbe3d9"/>
+  <text x="70" y="82" class="title">Primary Bedroom Rug Directions</text>
+  <text x="70" y="126" class="sub">8x10 replacement for the gray shag: calm, low-pile, office-chair friendly, and compatible with gray now / soft green later.</text>
+  <g transform="translate(70 156)">
+    <rect x="0" y="0" width="152" height="28" rx="14" fill="#c9d2c4"/>
+    <text x="18" y="20" class="tag">SOFT GREEN</text>
+    <rect x="170" y="0" width="120" height="28" rx="14" fill="#b8b0a6"/>
+    <text x="188" y="20" class="tag">WARM GRAY</text>
+    <rect x="308" y="0" width="92" height="28" rx="14" fill="#e4dbcc"/>
+    <text x="326" y="20" class="tag">OAT</text>
+    <rect x="418" y="0" width="88" height="28" rx="14" fill="#a96549"/>
+    <text x="436" y="20" class="tag" fill="#fff">CLAY</text>
+    <rect x="524" y="0" width="100" height="28" rx="14" fill="#747b67"/>
+    <text x="542" y="20" class="tag" fill="#fff">OLIVE</text>
+  </g>
+
+  <g transform="translate(70 250)" filter="url(#shadow)">
+    <rect width="705" height="365" rx="10" fill="#ffffff"/>
+    <rect x="36" y="95" width="300" height="205" rx="14" fill="url(#brokenStripe)" stroke="#d3cabd"/>
+    <rect x="76" y="130" width="220" height="118" rx="7" fill="#8f6f4d"/>
+    <rect x="96" y="147" width="180" height="84" rx="5" fill="#e9e2d6"/>
+    <rect x="100" y="151" width="172" height="76" rx="4" fill="#f3eee6"/>
+    <text x="370" y="65" class="panel-title">1. Warm Ivory Quiet Pattern</text>
+    <text x="370" y="108" class="panel-copy">The safest strong choice.</text>
+    <text x="370" y="142" class="panel-copy">Brightens the dark gray tile but stays calm.</text>
+    <text x="370" y="176" class="panel-copy">Subtle broken lines hide dust and lint.</text>
+    <text x="370" y="226" class="small">Best materials: low-pile wool, washable,</text>
+    <text x="370" y="252" class="small">performance polyester, thin power-loomed.</text>
+    <text x="370" y="310" class="tag">BEDROOM FEEL: AIRIER + SERENE</text>
+  </g>
+
+  <g transform="translate(825 250)" filter="url(#shadow)">
+    <rect width="705" height="365" rx="10" fill="#ffffff"/>
+    <rect x="36" y="95" width="300" height="205" rx="14" fill="#d9cfbd" stroke="#c8bea9"/>
+    <rect x="70" y="120" width="232" height="154" rx="74" fill="none" stroke="#9f715d" stroke-width="18" opacity=".72"/>
+    <rect x="106" y="145" width="160" height="104" rx="50" fill="none" stroke="#6f7c63" stroke-width="12" opacity=".55"/>
+    <path d="M62 112 C112 142, 92 240, 148 272 M286 116 C235 145, 262 236, 205 274" fill="none" stroke="#b98d62" stroke-width="10" opacity=".5"/>
+    <rect x="76" y="130" width="220" height="118" rx="7" fill="#8f6f4d"/>
+    <rect x="98" y="151" width="176" height="76" rx="4" fill="#f0e9dd"/>
+    <text x="370" y="65" class="panel-title">2. Muted Vintage / Oushak</text>
+    <text x="370" y="108" class="panel-copy">The most “designed” option.</text>
+    <text x="370" y="142" class="panel-copy">Adds warmth, age, and softness without</text>
+    <text x="370" y="176" class="panel-copy">turning the bedroom loud.</text>
+    <text x="370" y="226" class="small">Look for faded taupe, stone, clay, olive,</text>
+    <text x="370" y="252" class="small">not red-red or navy-heavy Persian.</text>
+    <text x="370" y="310" class="tag">BEDROOM FEEL: CALM + COLLECTED</text>
+  </g>
+
+  <g transform="translate(70 665)" filter="url(#shadow)">
+    <rect width="705" height="365" rx="10" fill="#ffffff"/>
+    <rect x="36" y="95" width="300" height="205" rx="14" fill="url(#mcmGrid)" stroke="#d4cabb"/>
+    <rect x="76" y="130" width="220" height="118" rx="7" fill="#8f6f4d"/>
+    <rect x="98" y="151" width="176" height="76" rx="4" fill="#eee7dc"/>
+    <text x="370" y="65" class="panel-title">3. Restrained MCM Geometric</text>
+    <text x="370" y="108" class="panel-copy">Connects directly to the furniture style.</text>
+    <text x="370" y="142" class="panel-copy">Works if the pattern is large, soft, and</text>
+    <text x="370" y="176" class="panel-copy">low contrast.</text>
+    <text x="370" y="226" class="small">Avoid sharp black-and-white geometry;</text>
+    <text x="370" y="252" class="small">it can feel busy beside a work chair.</text>
+    <text x="370" y="310" class="tag">BEDROOM FEEL: MODERN + TIDY</text>
+  </g>
+
+  <g transform="translate(825 665)" filter="url(#shadow)">
+    <rect width="705" height="365" rx="10" fill="#ffffff"/>
+    <rect x="36" y="95" width="300" height="205" rx="14" fill="url(#flatweave)" stroke="#bcb3a4"/>
+    <rect x="76" y="130" width="220" height="118" rx="7" fill="#8f6f4d"/>
+    <rect x="98" y="151" width="176" height="76" rx="4" fill="#efe8de"/>
+    <circle cx="305" cy="270" r="22" fill="#4d5350" opacity=".72"/>
+    <text x="370" y="65" class="panel-title">4. Performance Flatweave Texture</text>
+    <text x="370" y="108" class="panel-copy">Texture without the shag problem.</text>
+    <text x="370" y="142" class="panel-copy">Best with a remote-work setup because</text>
+    <text x="370" y="176" class="panel-copy">chairs move more easily.</text>
+    <text x="370" y="226" class="small">Choose jute-look or wool-look synthetic;</text>
+    <text x="370" y="252" class="small">real chunky jute may feel rough and dusty.</text>
+    <text x="370" y="310" class="tag">BEDROOM FEEL: NATURAL + PRACTICAL</text>
+  </g>
+</svg>

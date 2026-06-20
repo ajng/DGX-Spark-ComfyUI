@@ -1,0 +1,105 @@
+{
+  "startedAt": "2026-05-21",
+  "topics": [
+    {
+      "name": "Haus Party",
+      "purpose": "Home decor topic",
+      "sessionKey": "agent:main:subagent:1d02d807-92ef-4ffb-9539-bfda2b248640",
+      "telegramTarget": {
+        "channel": "telegram",
+        "chatId": "-5129700428",
+        "title": "Haus Party",
+        "type": "group",
+        "source": "GetIDsBot"
+      },
+      "status": "session_created_target_mapped"
+    },
+    {
+      "name": "Style",
+      "groupName": "Closet Counsel",
+      "purpose": "Fashion style topic",
+      "sessionKey": "agent:main:subagent:d5a1c12a-f064-46a3-9746-642d727f3dbf",
+      "telegramTarget": {
+        "channel": "telegram",
+        "chatId": "-5178503644",
+        "title": "Closet Counsel",
+        "type": "group",
+        "source": "GetIDsBot"
+      },
+      "status": "session_created_target_mapped"
+    },
+    {
+      "name": "Media",
+      "groupName": "The Watchlist desk",
+      "purpose": "Media management topic",
+      "sessionKey": "agent:main:subagent:abcb4199-9e70-4363-adfd-d0f5bbdb4935",
+      "telegramTarget": {
+        "channel": "telegram",
+        "chatId": "-5002908918",
+        "title": "The Watchlist Desk",
+        "type": "group",
+        "source": "GetIDsBot"
+      },
+      "status": "session_created_target_mapped"
+    },
+    {
+      "name": "OpenClaw Ops",
+      "sessionKey": "agent:main:telegram:default:direct:8683306243",
+      "telegramTarget": {
+        "channel": "telegram",
+        "chatId": "8683306243",
+        "title": "Albert DM",
+        "type": "direct",
+        "source": "current DM"
+      },
+      "status": "session_created_target_mapped"
+    },
+    {
+      "name": "Kinder Lab",
+      "groupName": "Kinder Lab",
+      "purpose": "Child rearing research, planning, and organization for Albert's kids",
+      "sessionKey": "agent:main:telegram:group:-5118502221",
+      "telegramTarget": {
+        "channel": "telegram",
+        "chatId": "-5118502221",
+        "title": "Kinder Lab",
+        "type": "group",
+        "source": "current Telegram group"
+      },
+      "status": "session_created_target_mapped"
+    },
+    {
+      "name": "House Ledger",
+      "groupName": "House Ledger",
+      "purpose": "Household money operations only: bills, budgets, cash flow, subscriptions, savings plans, home spending, and household financial tradeoffs",
+      "sessionKey": "agent:main:telegram:group:-5177197353",
+      "telegramTarget": {
+        "channel": "telegram",
+        "chatId": "-5177197353",
+        "title": "House Ledger",
+        "type": "group",
+        "source": "current Telegram group"
+      },
+      "status": "session_created_target_mapped",
+      "handoffRule": "If a question is mainly about brokerage decisions, investing, trading, or portfolio strategy, move it to Stonk Quest."
+    }
+  ],
+  "chats": [
+    {
+      "name": "Shop Scout",
+      "purpose": "Shopping topic",
+      "telegramTarget": {
+        "channel": "telegram",
+        "chatId": "-5138833184",
+        "title": "Shop Scout",
+        "type": "group",
+        "source": "GetIDsBot"
+      },
+      "status": "target_mapped",
+      "handoffRule": "Use style/home threads to define taste and requirements; hand off to Shop Scout once intent becomes likely-to-buy if the right option appears."
+    }
+  ],
+  "cronProofJob": "009e7259-b5ae-4296-9323-8d846da01310",
+  "needsAlbert": [],
+  "namesConfirmed": true
+}

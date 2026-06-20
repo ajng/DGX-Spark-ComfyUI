@@ -1,0 +1,87 @@
+{
+  "generated_at": "2026-06-07T17:40:09.199418+00:00",
+  "source": "Yahoo Finance quote endpoint",
+  "regime": {
+    "regime": "defensive_tape",
+    "summary": "Defensives are absorbing flows while tech stays soft.",
+    "benchmarks": {
+      "QQQ_day_change_percent": -4.5,
+      "XLE_day_change_percent": 2.45,
+      "XLV_day_change_percent": 2.37
+    }
+  },
+  "actionable_symbols": [
+    "JPM"
+  ],
+  "watchlist": [
+    {
+      "symbol": "JPM",
+      "role": "defense",
+      "thesis": "Banks can hold up better if firmer rates stay in control.",
+      "price": 312.37,
+      "previous_close": 299.31,
+      "day_change_percent": 4.36,
+      "trigger_above": 315.0,
+      "secondary_trigger_above": null,
+      "invalidation_below": 309.5,
+      "status": "near_trigger",
+      "distance_to_trigger_percent": 0.84
+    },
+    {
+      "symbol": "XLV",
+      "role": "defense",
+      "thesis": "Healthcare is the defensive fallback if the tape stays shaky.",
+      "price": 153.01,
+      "previous_close": 149.47,
+      "day_change_percent": 2.37,
+      "trigger_above": 154.7,
+      "secondary_trigger_above": null,
+      "invalidation_below": 152.1,
+      "status": "waiting",
+      "distance_to_trigger_percent": 1.1
+    },
+    {
+      "symbol": "NVDA",
+      "role": "offense",
+      "thesis": "AI trade only matters on a real reclaim, not a hope bounce.",
+      "price": 205.1,
+      "previous_close": 211.14,
+      "day_change_percent": -2.86,
+      "trigger_above": 210.0,
+      "secondary_trigger_above": 214.0,
+      "invalidation_below": 204.0,
+      "status": "waiting",
+      "distance_to_trigger_percent": 2.39
+    },
+    {
+      "symbol": "XLE",
+      "role": "offense",
+      "thesis": "Sector-level energy confirmation if flows stay in oil.",
+      "price": 57.67,
+      "previous_close": 56.29,
+      "day_change_percent": 2.45,
+      "trigger_above": 58.5,
+      "secondary_trigger_above": null,
+      "invalidation_below": 57.6,
+      "status": "waiting",
+      "distance_to_trigger_percent": 1.44
+    },
+    {
+      "symbol": "XOM",
+      "role": "offense",
+      "thesis": "Energy leadership is valid if oil stays strong and XOM confirms.",
+      "price": 149.92,
+      "previous_close": 145.26,
+      "day_change_percent": 3.21,
+      "trigger_above": 152.0,
+      "secondary_trigger_above": null,
+      "invalidation_below": 149.4,
+      "status": "waiting",
+      "distance_to_trigger_percent": 1.39
+    }
+  ],
+  "next_steps": [
+    "Defensive tape. XLV is the cleaner expression if a lower-beta trade is needed.",
+    "Do not request a trade unless the symbol is still confirmed inside the stated approval window."
+  ]
+}

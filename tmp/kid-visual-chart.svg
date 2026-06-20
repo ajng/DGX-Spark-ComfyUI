@@ -1,0 +1,52 @@
+<svg width="1080" height="1440" viewBox="0 0 1080 1440" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1080" height="1440" rx="48" fill="#FFF8E8"/>
+  <circle cx="120" cy="110" r="54" fill="#FFB703" opacity="0.35"/>
+  <circle cx="960" cy="132" r="70" fill="#8ECAE6" opacity="0.45"/>
+  <circle cx="960" cy="1290" r="88" fill="#FB8500" opacity="0.18"/>
+  <rect x="60" y="52" width="960" height="170" rx="36" fill="#FFFFFF"/>
+  <text x="540" y="120" text-anchor="middle" font-family="Verdana, Arial, sans-serif" font-size="58" font-weight="700" fill="#1F2937">My Daily Chart</text>
+  <text x="540" y="175" text-anchor="middle" font-family="Verdana, Arial, sans-serif" font-size="28" fill="#4B5563">A simple kid-friendly routine preview</text>
+
+  <rect x="60" y="260" width="960" height="330" rx="40" fill="#D9F99D"/>
+  <circle cx="155" cy="340" r="46" fill="#FDE68A"/>
+  <circle cx="140" cy="332" r="8" fill="#111827"/>
+  <circle cx="170" cy="332" r="8" fill="#111827"/>
+  <path d="M138 356C146 368 164 368 172 356" stroke="#111827" stroke-width="6" stroke-linecap="round"/>
+  <text x="230" y="350" font-family="Verdana, Arial, sans-serif" font-size="52" font-weight="700" fill="#14532D">Morning</text>
+  <text x="132" y="430" font-family="Verdana, Arial, sans-serif" font-size="34" fill="#1F2937">◯ Get dressed</text>
+  <text x="132" y="490" font-family="Verdana, Arial, sans-serif" font-size="34" fill="#1F2937">◯ Brush teeth</text>
+  <text x="132" y="550" font-family="Verdana, Arial, sans-serif" font-size="34" fill="#1F2937">◯ Eat breakfast</text>
+  <text x="760" y="430" font-family="Verdana, Arial, sans-serif" font-size="92">👕</text>
+  <text x="855" y="430" font-family="Verdana, Arial, sans-serif" font-size="92">🪥</text>
+  <text x="807" y="535" font-family="Verdana, Arial, sans-serif" font-size="92">🍎</text>
+
+  <rect x="60" y="630" width="960" height="380" rx="40" fill="#BFDBFE"/>
+  <circle cx="155" cy="710" r="46" fill="#FDE68A"/>
+  <circle cx="140" cy="702" r="8" fill="#111827"/>
+  <circle cx="170" cy="702" r="8" fill="#111827"/>
+  <path d="M138 726C146 738 164 738 172 726" stroke="#111827" stroke-width="6" stroke-linecap="round"/>
+  <text x="230" y="720" font-family="Verdana, Arial, sans-serif" font-size="52" font-weight="700" fill="#1E3A8A">After School</text>
+  <text x="132" y="800" font-family="Verdana, Arial, sans-serif" font-size="34" fill="#1F2937">◯ Snack</text>
+  <text x="132" y="860" font-family="Verdana, Arial, sans-serif" font-size="34" fill="#1F2937">◯ Homework</text>
+  <text x="132" y="920" font-family="Verdana, Arial, sans-serif" font-size="34" fill="#1F2937">◯ Play</text>
+  <text x="132" y="980" font-family="Verdana, Arial, sans-serif" font-size="34" fill="#1F2937">◯ Tidy up</text>
+  <text x="760" y="800" font-family="Verdana, Arial, sans-serif" font-size="92">🍌</text>
+  <text x="855" y="800" font-family="Verdana, Arial, sans-serif" font-size="92">📚</text>
+  <text x="760" y="910" font-family="Verdana, Arial, sans-serif" font-size="92">⚽</text>
+  <text x="855" y="910" font-family="Verdana, Arial, sans-serif" font-size="92">🧸</text>
+
+  <rect x="60" y="1050" width="960" height="290" rx="40" fill="#FBCFE8"/>
+  <circle cx="155" cy="1130" r="46" fill="#FDE68A"/>
+  <circle cx="140" cy="1122" r="8" fill="#111827"/>
+  <circle cx="170" cy="1122" r="8" fill="#111827"/>
+  <path d="M138 1146C146 1158 164 1158 172 1146" stroke="#111827" stroke-width="6" stroke-linecap="round"/>
+  <text x="230" y="1140" font-family="Verdana, Arial, sans-serif" font-size="52" font-weight="700" fill="#9D174D">Bedtime</text>
+  <text x="132" y="1220" font-family="Verdana, Arial, sans-serif" font-size="34" fill="#1F2937">◯ Bath</text>
+  <text x="132" y="1280" font-family="Verdana, Arial, sans-serif" font-size="34" fill="#1F2937">◯ Pajamas</text>
+  <text x="470" y="1220" font-family="Verdana, Arial, sans-serif" font-size="34" fill="#1F2937">◯ Story time</text>
+  <text x="470" y="1280" font-family="Verdana, Arial, sans-serif" font-size="34" fill="#1F2937">◯ Sleep</text>
+  <text x="805" y="1225" font-family="Verdana, Arial, sans-serif" font-size="92">🛁</text>
+  <text x="900" y="1225" font-family="Verdana, Arial, sans-serif" font-size="92">🛌</text>
+
+  <text x="540" y="1390" text-anchor="middle" font-family="Verdana, Arial, sans-serif" font-size="24" fill="#6B7280">Sample concept: can be customized for chores, rewards, or school routines</text>
+</svg>

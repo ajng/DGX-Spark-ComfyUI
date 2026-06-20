@@ -1,0 +1,261 @@
+{
+  "as_of": "2026-05-29T00:00:00Z",
+  "portfolio_total_usd": 35861.86,
+  "buying_power_usd": 4751.93,
+  "cash_percent": 13.25,
+  "core_total_usd": 11864.3,
+  "core_weight_percent": 33.08,
+  "preferred_build_symbol": "VOO",
+  "cash_status": {
+    "target_floor_percent": 10.0,
+    "target_ceiling_percent": 15.0,
+    "within_range": true
+  },
+  "oversized_single_names": [
+    {
+      "symbol": "GOOGL",
+      "asset_type": "stock",
+      "value_usd": 4396.34,
+      "weight_percent": 12.26
+    }
+  ],
+  "micro_positions": [
+    {
+      "symbol": "GE",
+      "asset_type": "stock",
+      "value_usd": 1068.18,
+      "weight_percent": 2.98
+    },
+    {
+      "symbol": "RIVN",
+      "asset_type": "stock",
+      "value_usd": 963.5,
+      "weight_percent": 2.69
+    },
+    {
+      "symbol": "XLE",
+      "asset_type": "etf",
+      "value_usd": 701.24,
+      "weight_percent": 1.96
+    },
+    {
+      "symbol": "META",
+      "asset_type": "stock",
+      "value_usd": 636.35,
+      "weight_percent": 1.77
+    },
+    {
+      "symbol": "MDB",
+      "asset_type": "stock",
+      "value_usd": 563.26,
+      "weight_percent": 1.57
+    },
+    {
+      "symbol": "TOL",
+      "asset_type": "stock",
+      "value_usd": 559.8,
+      "weight_percent": 1.56
+    },
+    {
+      "symbol": "MSFT",
+      "asset_type": "stock",
+      "value_usd": 433.92,
+      "weight_percent": 1.21
+    },
+    {
+      "symbol": "AVGO",
+      "asset_type": "stock",
+      "value_usd": 299.21,
+      "weight_percent": 0.83
+    },
+    {
+      "symbol": "CRM",
+      "asset_type": "stock",
+      "value_usd": 288.56,
+      "weight_percent": 0.8
+    },
+    {
+      "symbol": "MCD",
+      "asset_type": "stock",
+      "value_usd": 248.62,
+      "weight_percent": 0.69
+    },
+    {
+      "symbol": "NVDA",
+      "asset_type": "stock",
+      "value_usd": 238.27,
+      "weight_percent": 0.66
+    },
+    {
+      "symbol": "HD",
+      "asset_type": "stock",
+      "value_usd": 207.49,
+      "weight_percent": 0.58
+    },
+    {
+      "symbol": "STUB",
+      "asset_type": "other",
+      "value_usd": 9.83,
+      "weight_percent": 0.03,
+      "note": "Verify this symbol or placeholder."
+    }
+  ],
+  "manual_review_positions": [
+    {
+      "symbol": "BRK_BERKSHIRE_UNVERIFIED",
+      "asset_type": "stock",
+      "value_usd": 2276.54,
+      "weight_percent": 6.35,
+      "note": "Verify exact Berkshire share class before any automated use."
+    },
+    {
+      "symbol": "STUB",
+      "asset_type": "other",
+      "value_usd": 9.83,
+      "weight_percent": 0.03,
+      "note": "Verify this symbol or placeholder."
+    }
+  ],
+  "holdings": [
+    {
+      "symbol": "VOO",
+      "asset_type": "etf",
+      "value_usd": 7931.58,
+      "weight_percent": 22.12
+    },
+    {
+      "symbol": "GOOGL",
+      "asset_type": "stock",
+      "value_usd": 4396.34,
+      "weight_percent": 12.26
+    },
+    {
+      "symbol": "QQQ",
+      "asset_type": "etf",
+      "value_usd": 3932.72,
+      "weight_percent": 10.97
+    },
+    {
+      "symbol": "BRK_BERKSHIRE_UNVERIFIED",
+      "asset_type": "stock",
+      "value_usd": 2276.54,
+      "weight_percent": 6.35,
+      "note": "Verify exact Berkshire share class before any automated use."
+    },
+    {
+      "symbol": "AAPL",
+      "asset_type": "stock",
+      "value_usd": 1482.22,
+      "weight_percent": 4.13
+    },
+    {
+      "symbol": "UPS",
+      "asset_type": "stock",
+      "value_usd": 1336.2,
+      "weight_percent": 3.73
+    },
+    {
+      "symbol": "EUAD",
+      "asset_type": "etf",
+      "value_usd": 1217.21,
+      "weight_percent": 3.39
+    },
+    {
+      "symbol": "AMZN",
+      "asset_type": "stock",
+      "value_usd": 1186.48,
+      "weight_percent": 3.31
+    },
+    {
+      "symbol": "COST",
+      "asset_type": "stock",
+      "value_usd": 1132.0,
+      "weight_percent": 3.16
+    },
+    {
+      "symbol": "GE",
+      "asset_type": "stock",
+      "value_usd": 1068.18,
+      "weight_percent": 2.98
+    },
+    {
+      "symbol": "RIVN",
+      "asset_type": "stock",
+      "value_usd": 963.5,
+      "weight_percent": 2.69
+    },
+    {
+      "symbol": "XLE",
+      "asset_type": "etf",
+      "value_usd": 701.24,
+      "weight_percent": 1.96
+    },
+    {
+      "symbol": "META",
+      "asset_type": "stock",
+      "value_usd": 636.35,
+      "weight_percent": 1.77
+    },
+    {
+      "symbol": "MDB",
+      "asset_type": "stock",
+      "value_usd": 563.26,
+      "weight_percent": 1.57
+    },
+    {
+      "symbol": "TOL",
+      "asset_type": "stock",
+      "value_usd": 559.8,
+      "weight_percent": 1.56
+    },
+    {
+      "symbol": "MSFT",
+      "asset_type": "stock",
+      "value_usd": 433.92,
+      "weight_percent": 1.21
+    },
+    {
+      "symbol": "AVGO",
+      "asset_type": "stock",
+      "value_usd": 299.21,
+      "weight_percent": 0.83
+    },
+    {
+      "symbol": "CRM",
+      "asset_type": "stock",
+      "value_usd": 288.56,
+      "weight_percent": 0.8
+    },
+    {
+      "symbol": "MCD",
+      "asset_type": "stock",
+      "value_usd": 248.62,
+      "weight_percent": 0.69
+    },
+    {
+      "symbol": "NVDA",
+      "asset_type": "stock",
+      "value_usd": 238.27,
+      "weight_percent": 0.66
+    },
+    {
+      "symbol": "HD",
+      "asset_type": "stock",
+      "value_usd": 207.49,
+      "weight_percent": 0.58
+    },
+    {
+      "symbol": "STUB",
+      "asset_type": "other",
+      "value_usd": 9.83,
+      "weight_percent": 0.03,
+      "note": "Verify this symbol or placeholder."
+    }
+  ],
+  "next_actions": [
+    "Use the current baseline as the starting post-screenshot state until fills are confirmed.",
+    "Trim oversized single-name exposure before adding new non-core positions.",
+    "Prefer building VOO over adding new fragmented positions.",
+    "Verify manual-review symbols before any automated symbol handling is introduced."
+  ]
+}

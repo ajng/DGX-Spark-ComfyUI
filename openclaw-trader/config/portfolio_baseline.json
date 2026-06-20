@@ -1,0 +1,31 @@
+{
+  "as_of": "2026-05-29T00:00:00Z",
+  "source": "OCR from Robinhood screenshots shared in Telegram group",
+  "portfolio_total_usd": 35861.86,
+  "buying_power_usd": 4751.93,
+  "cash_earning_interest_usd": 4752.85,
+  "holdings": [
+    { "symbol": "VOO", "value_usd": 7931.58, "asset_type": "etf" },
+    { "symbol": "GOOGL", "value_usd": 4396.34, "asset_type": "stock" },
+    { "symbol": "QQQ", "value_usd": 3932.72, "asset_type": "etf" },
+    { "symbol": "BRK_BERKSHIRE_UNVERIFIED", "value_usd": 2276.54, "asset_type": "stock", "note": "Verify exact Berkshire share class before any automated use." },
+    { "symbol": "AAPL", "value_usd": 1482.22, "asset_type": "stock" },
+    { "symbol": "UPS", "value_usd": 1336.20, "asset_type": "stock" },
+    { "symbol": "EUAD", "value_usd": 1217.21, "asset_type": "etf" },
+    { "symbol": "AMZN", "value_usd": 1186.48, "asset_type": "stock" },
+    { "symbol": "COST", "value_usd": 1132.00, "asset_type": "stock" },
+    { "symbol": "GE", "value_usd": 1068.18, "asset_type": "stock" },
+    { "symbol": "RIVN", "value_usd": 963.50, "asset_type": "stock" },
+    { "symbol": "XLE", "value_usd": 701.24, "asset_type": "etf" },
+    { "symbol": "META", "value_usd": 636.35, "asset_type": "stock" },
+    { "symbol": "MDB", "value_usd": 563.26, "asset_type": "stock" },
+    { "symbol": "TOL", "value_usd": 559.80, "asset_type": "stock" },
+    { "symbol": "MSFT", "value_usd": 433.92, "asset_type": "stock" },
+    { "symbol": "AVGO", "value_usd": 299.21, "asset_type": "stock" },
+    { "symbol": "CRM", "value_usd": 288.56, "asset_type": "stock" },
+    { "symbol": "MCD", "value_usd": 248.62, "asset_type": "stock" },
+    { "symbol": "NVDA", "value_usd": 238.27, "asset_type": "stock" },
+    { "symbol": "HD", "value_usd": 207.49, "asset_type": "stock" },
+    { "symbol": "STUB", "value_usd": 9.83, "asset_type": "other", "note": "Verify this symbol or placeholder." }
+  ]
+}

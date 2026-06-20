@@ -1,0 +1,42 @@
+{
+  "generated_from": "Stonk Quest weekend plan as of 2026-06-07",
+  "benchmarks": ["QQQ", "SPY", "XLE", "XLV"],
+  "watchlist": [
+    {
+      "symbol": "NVDA",
+      "role": "offense",
+      "thesis": "AI trade only matters on a real reclaim, not a hope bounce.",
+      "trigger_above": 210.0,
+      "secondary_trigger_above": 214.0,
+      "invalidation_below": 204.0
+    },
+    {
+      "symbol": "XOM",
+      "role": "offense",
+      "thesis": "Energy leadership is valid if oil stays strong and XOM confirms.",
+      "trigger_above": 152.0,
+      "invalidation_below": 149.4
+    },
+    {
+      "symbol": "XLE",
+      "role": "offense",
+      "thesis": "Sector-level energy confirmation if flows stay in oil.",
+      "trigger_above": 58.5,
+      "invalidation_below": 57.6
+    },
+    {
+      "symbol": "JPM",
+      "role": "defense",
+      "thesis": "Banks can hold up better if firmer rates stay in control.",
+      "trigger_above": 315.0,
+      "invalidation_below": 309.5
+    },
+    {
+      "symbol": "XLV",
+      "role": "defense",
+      "thesis": "Healthcare is the defensive fallback if the tape stays shaky.",
+      "trigger_above": 154.7,
+      "invalidation_below": 152.1
+    }
+  ]
+}

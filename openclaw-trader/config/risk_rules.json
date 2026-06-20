@@ -1,0 +1,17 @@
+{
+  "core_symbols": ["VOO", "QQQ"],
+  "max_single_stock_percent": 7.0,
+  "min_keep_position_percent": 3.0,
+  "target_cash_floor_percent": 10.0,
+  "target_cash_ceiling_percent": 15.0,
+  "preferred_build_symbol": "VOO",
+  "manual_review_symbols": [
+    "BRK_BERKSHIRE_UNVERIFIED",
+    "STUB"
+  ],
+  "notes": [
+    "Do not add new tiny positions.",
+    "Use deterministic reports first; no broker automation in this phase.",
+    "Human execution remains required."
+  ]
+}

@@ -1,0 +1,742 @@
+{
+  "version": 1,
+  "updatedAt": "2026-05-30T19:35:06.967Z",
+  "entries": {
+    "memory:memory/2026-05-19.md:1:4": {
+      "key": "memory:memory/2026-05-19.md:1:4",
+      "path": "memory/2026-05-19.md",
+      "startLine": 1,
+      "endLine": 4,
+      "source": "memory",
+      "snippet": "# 2026-05-19 - Albert said he went through a long local-model experiment and found the Ubuntu machine inadequate. He is back to using GPT-5.5 exclusively. Treat GPT-5.5 as the default model path unless he explicitly asks to revisit local models.",
+      "recallCount": 4,
+      "dailyCount": 0,
+      "groundedCount": 0,
+      "totalScore": 2.3856419149924255,
+      "maxScore": 1,
+      "firstRecalledAt": "2026-05-19T23:16:38.291Z",
+      "lastRecalledAt": "2026-05-30T18:04:34.843Z",
+      "queryHashes": [
+        "cae7441b7c16",
+        "bbf247be7462",
+        "421ccac108e0",
+        "7cc4c5daeeeb"
+      ],
+      "recallDays": [
+        "2026-05-19",
+        "2026-05-22",
+        "2026-05-26",
+        "2026-05-30"
+      ],
+      "conceptTags": [
+        "gpt",
+        "local-model",
+        "gpt-5.5",
+        "albert",
+        "said",
+        "went",
+        "local",
+        "model"
+      ]
+    },
+    "memory:memory/2026-05-20.md:1:12": {
+      "key": "memory:memory/2026-05-20.md:1:12",
+      "path": "memory/2026-05-20.md",
+      "startLine": 1,
+      "endLine": 12,
+      "source": "memory",
+      "snippet": "# 2026-05-20 ## Albert style profile seed - Context: Group topic for style research, visual outfit planning, trend research, and narrowing clothing options before handoff to a separate \"Shop Scout\" topic for purchase scouting. - Working aesthetic: \"Strategic Architect\" - sophisticated, tech-forward, polished-casual, authoritative but modern. - Prior event reference: Salesforce TrailblazerDX in San Francisco, mid-April. Role was Lead Solutions Architect / senior technical professional. Needed elevated tech-professional clothing for conference sessions, networking, travel, and project discussions. - Successful formula: Unstructured navy blazer + tailored neutral chinos in Stone or Walnut + d",
+      "recallCount": 6,
+      "dailyCount": 0,
+      "groundedCount": 0,
+      "totalScore": 4.834319731529199,
+      "maxScore": 1,
+      "firstRecalledAt": "2026-05-21T17:28:53.148Z",
+      "lastRecalledAt": "2026-05-26T17:33:45.049Z",
+      "queryHashes": [
+        "8ce3c21778f3",
+        "bc054c90c487",
+        "67e2384f3c86",
+        "ca0ebff5dbe8",
+        "13e75c998b01",
+        "421ccac108e0"
+      ],
+      "recallDays": [
+        "2026-05-21",
+        "2026-05-22",
+        "2026-05-26"
+      ],
+      "conceptTags": [
+        "network",
+        "tech-forward",
+        "polished-casual",
+        "mid-april",
+        "tech-professional",
+        "albert",
+        "style",
+        "profile"
+      ]
+    },
+    "memory:memory/2026-05-20.md:10:18": {
+      "key": "memory:memory/2026-05-20.md:10:18",
+      "path": "memory/2026-05-20.md",
+      "startLine": 10,
+      "endLine": 18,
+      "source": "memory",
+      "snippet": "- Palette signals: Navy, Stone, Walnut, crisp neutrals, likely white/light blue shirts. - Silhouette signals: Unstructured blazers, slim-straight trousers/chinos, tailored mid-layers. Avoid baggy traditional fits. - Fabric priorities: Performance tech blends, wrinkle resistance, breathability, shape retention from suitcase to event, strategic layering for variable climate. - Footwear standard: Comfort-forward premium hybrids such as Cole Haan, sleek black sneakers, or specifically coordinated brown leather dress sneakers. Known gap: the right brown/walnut-compatible hybrid shoe. - Shopping list seed: light blue shirt, white shirt, and gray blazer. - Visual preference signals from first refer",
+      "recallCount": 5,
+      "dailyCount": 0,
+      "groundedCount": 0,
+      "totalScore": 3.5046092430689813,
+      "maxScore": 1,
+      "firstRecalledAt": "2026-05-21T17:28:53.148Z",
+      "lastRecalledAt": "2026-05-26T17:33:45.049Z",
+      "queryHashes": [
+        "8ce3c21778f3",
+        "bc054c90c487",
+        "67e2384f3c86",
+        "ca0ebff5dbe8",
+        "421ccac108e0"
+      ],
+      "recallDays": [
+        "2026-05-21",
+        "2026-05-22",
+        "2026-05-26"
+      ],
+      "conceptTags": [
+        "white/light",
+        "slim-straight",
+        "trousers/chinos",
+        "mid-layers",
+        "comfort-forward",
+        "brown/walnut-compatible",
+        "palette",
+        "signals"
+      ]
+    },
+    "memory:memory/2026-05-21.md:1:17": {
+      "key": "memory:memory/2026-05-21.md:1:17",
+      "path": "memory/2026-05-21.md",
+      "startLine": 1,
+      "endLine": 17,
+      "source": "memory",
+      "snippet": "# 2026-05-21 ## Haus Party topic session - Initialized kept OpenClaw topic session context for Haus Party. - Purpose: home, decor, and room visual context; support Telegram group-aware replies once Albert connects the relevant group/topic. - Albert identified the current Telegram topic as Haus Party, mentally labeled for home decor and styling. - Keep Phase 1 setup/status chatter out of Haus Party unless it is directly relevant to home/decor/styling. - Still useful for decor work: room photos, measurements, constraints, and style goals for the first space. ## 2026-05-21 Style calibration - Closet Counsel refined conference outfit target: mid-40s strategic casual; navy blazer with stone/wal",
+      "recallCount": 1,
+      "dailyCount": 0,
+      "groundedCount": 0,
+      "totalScore": 1,
+      "maxScore": 1,
+      "firstRecalledAt": "2026-05-21T23:11:44.957Z",
+      "lastRecalledAt": "2026-05-21T23:11:44.957Z",
+      "queryHashes": [
+        "bc054c90c487"
+      ],
+      "recallDays": [
+        "2026-05-21"
+      ],
+      "conceptTags": [
+        "group-aware",
+        "group/topic",
+        "setup/status",
+        "home/decor/styling",
+        "mid-40s",
+        "stone/wal",
+        "haus",
+        "party"
+      ]
+    },
+    "memory:memory/2026-05-21.md:16:28": {
+      "key": "memory:memory/2026-05-21.md:16:28",
+      "path": "memory/2026-05-21.md",
+      "startLine": 16,
+      "endLine": 28,
+      "source": "memory",
+      "snippet": "- Shop Scout is the shopping topic/chat. Use style/home threads first when the question is broad and taste-heavy: fit, fabric, collar, sleeve length, budget, use case, quality bar, and dealbreakers. - Hand off to Shop Scout when the intent becomes \"I am likely to buy if the right option appears.\" A tight buying brief plus a few example options is enough; it does not need to be narrowed to one item. - For non-brand-specific items such as \"light blue dress shirt,\" create a category watch rather than an exact SKU watch. Evaluate fabric/construction for price, reputable retailer and returns, fit availability, non-final-sale status unless confident, meaningful discount versus quality tier, and av",
+      "recallCount": 1,
+      "dailyCount": 0,
+      "groundedCount": 0,
+      "totalScore": 1,
+      "maxScore": 1,
+      "firstRecalledAt": "2026-05-21T23:11:44.957Z",
+      "lastRecalledAt": "2026-05-21T23:11:44.957Z",
+      "queryHashes": [
+        "bc054c90c487"
+      ],
+      "recallDays": [
+        "2026-05-21"
+      ],
+      "conceptTags": [
+        "topic/chat",
+        "style/home",
+        "taste-heavy",
+        "non-brand-specific",
+        "fabric/construction",
+        "non-final-sale",
+        "shop",
+        "scout"
+      ]
+    },
+    "memory:memory/2026-05-21.md:27:38": {
+      "key": "memory:memory/2026-05-21.md:27:38",
+      "path": "memory/2026-05-21.md",
+      "startLine": 27,
+      "endLine": 38,
+      "source": "memory",
+      "snippet": "- Albert kicked off the Sonarr backlog search for The Good Wife. Sonarr sent S01E01 through at least S01E17 to SABnzbd from NZBgeek, and checked queue entries showed trackedDownloadStatus: ok. - Diagnosis: not a wrong-show issue; the series was monitored but empty because the backlog search had not been run. Expect downloads to start filling in. ## Telegram group context - Albert identified the current Telegram group/channel context as \"Shop Scout\", intended for shopping research. Treat future direct mentions here as shopping research unless the message says otherwise. ## OpenClaw Ops routing - Albert does not have a separate OpenClaw Ops group; use this Telegram DM for OpenClaw setup, ro",
+      "recallCount": 2,
+      "dailyCount": 0,
+      "groundedCount": 0,
+      "totalScore": 1.6321290534363317,
+      "maxScore": 1,
+      "firstRecalledAt": "2026-05-22T00:45:42.950Z",
+      "lastRecalledAt": "2026-05-22T01:22:36.076Z",
+      "queryHashes": [
+        "b96847867f3b",
+        "67e2384f3c86"
+      ],
+      "recallDays": [
+        "2026-05-22"
+      ],
+      "conceptTags": [
+        "wrong-show",
+        "group/channel",
+        "albert",
+        "kicked",
+        "off",
+        "sonarr",
+        "backlog",
+        "good"
+      ]
+    },
+    "memory:memory/2026-05-21.md:16:30": {
+      "key": "memory:memory/2026-05-21.md:16:30",
+      "path": "memory/2026-05-21.md",
+      "startLine": 16,
+      "endLine": 30,
+      "source": "memory",
+      "snippet": "## Shop Scout shopping handoff - Shop Scout Telegram group id from GetIDsBot: -5138833184; title: Shop Scout; type: group. - Shop Scout is the shopping topic/chat. Use style/home threads first when the question is broad and taste-heavy: fit, fabric, collar, sleeve length, budget, use case, quality bar, and dealbreakers. - Hand off to Shop Scout when the intent becomes \"I am likely to buy if the right option appears.\" A tight buying brief plus a few example options is enough; it does not need to be narrowed to one item. - For non-brand-specific items such as \"light blue dress shirt,\" create a category watch rather than an exact SKU watch. Evaluate fabric/construction for price, reputable ret",
+      "recallCount": 5,
+      "dailyCount": 0,
+      "groundedCount": 0,
+      "totalScore": 4.901177188420139,
+      "maxScore": 1,
+      "firstRecalledAt": "2026-05-22T00:45:42.950Z",
+      "lastRecalledAt": "2026-05-22T01:52:00.117Z",
+      "queryHashes": [
+        "b96847867f3b",
+        "67e2384f3c86",
+        "ca0ebff5dbe8",
+        "3c765db488f5",
+        "13e75c998b01"
+      ],
+      "recallDays": [
+        "2026-05-22"
+      ],
+      "conceptTags": [
+        "topic/chat",
+        "style/home",
+        "taste-heavy",
+        "non-brand-specific",
+        "fabric/construction",
+        "shop",
+        "scout",
+        "shopping"
+      ]
+    },
+    "memory:memory/2026-05-21.md:1:19": {
+      "key": "memory:memory/2026-05-21.md:1:19",
+      "path": "memory/2026-05-21.md",
+      "startLine": 1,
+      "endLine": 19,
+      "source": "memory",
+      "snippet": "# 2026-05-21 ## Haus Party topic session - Initialized kept OpenClaw topic session context for Haus Party. - Purpose: home, decor, and room visual context; support Telegram group-aware replies once Albert connects the relevant group/topic. - Albert identified the current Telegram topic as Haus Party, mentally labeled for home decor and styling. - Haus Party Telegram group id from GetIDsBot: -5129700428; title: Haus Party; type: group. - Keep Phase 1 setup/status chatter out of Haus Party unless it is directly relevant to home/decor/styling. - Still useful for decor work: room photos, measurements, constraints, and style goals for the first space. ## 2026-05-21 Style calibration - Closet Co",
+      "recallCount": 12,
+      "dailyCount": 0,
+      "groundedCount": 0,
+      "totalScore": 7.31958006322384,
+      "maxScore": 1,
+      "firstRecalledAt": "2026-05-22T01:22:36.076Z",
+      "lastRecalledAt": "2026-05-30T00:06:05.408Z",
+      "queryHashes": [
+        "67e2384f3c86",
+        "ca0ebff5dbe8",
+        "3c765db488f5",
+        "13e75c998b01",
+        "62ea58863780",
+        "421ccac108e0",
+        "482f495416bf",
+        "875e63482666",
+        "f2df0017cbf1",
+        "efc96b9faabf",
+        "05aa7a6b9a1a",
+        "619e741f9c0e"
+      ],
+      "recallDays": [
+        "2026-05-22",
+        "2026-05-26",
+        "2026-05-27",
+        "2026-05-29",
+        "2026-05-30"
+      ],
+      "conceptTags": [
+        "group-aware",
+        "group/topic",
+        "setup/status",
+        "home/decor/styling",
+        "haus",
+        "party",
+        "topic",
+        "initialized"
+      ]
+    },
+    "memory:memory/2026-05-21.md:27:39": {
+      "key": "memory:memory/2026-05-21.md:27:39",
+      "path": "memory/2026-05-21.md",
+      "startLine": 27,
+      "endLine": 39,
+      "source": "memory",
+      "snippet": "- Albert kicked off the Sonarr backlog search for The Good Wife. Sonarr sent S01E01 through at least S01E17 to SABnzbd from NZBgeek, and checked queue entries showed trackedDownloadStatus: ok. - Diagnosis: not a wrong-show issue; the series was monitored but empty because the backlog search had not been run. Expect downloads to start filling in. ## Telegram group context - Albert identified the current Telegram group/channel context as \"Shop Scout\", intended for shopping research. Treat future direct mentions here as shopping research unless the message says otherwise. - Closet Counsel shopping follow-up finds: strongest shirt candidates were Ledbury Journey Flex blue solid and white Journe",
+      "recallCount": 3,
+      "dailyCount": 0,
+      "groundedCount": 0,
+      "totalScore": 3,
+      "maxScore": 1,
+      "firstRecalledAt": "2026-05-22T01:28:22.327Z",
+      "lastRecalledAt": "2026-05-22T01:52:00.117Z",
+      "queryHashes": [
+        "ca0ebff5dbe8",
+        "3c765db488f5",
+        "13e75c998b01"
+      ],
+      "recallDays": [
+        "2026-05-22"
+      ],
+      "conceptTags": [
+        "wrong-show",
+        "group/channel",
+        "follow-up",
+        "albert",
+        "kicked",
+        "off",
+        "sonarr",
+        "backlog"
+      ]
+    },
+    "memory:memory/2026-05-21.md:16:27": {
+      "key": "memory:memory/2026-05-21.md:16:27",
+      "path": "memory/2026-05-21.md",
+      "startLine": 16,
+      "endLine": 27,
+      "source": "memory",
+      "snippet": "## Shop Scout shopping handoff - Shop Scout Telegram group id from GetIDsBot: -5138833184; title: Shop Scout; type: group. - Shop Scout is the shopping topic/chat. Use style/home threads first when the question is broad and taste-heavy: fit, fabric, collar, sleeve length, budget, use case, quality bar, and dealbreakers. - Hand off to Shop Scout when the intent becomes \"I am likely to buy if the right option appears.\" A tight buying brief plus a few example options is enough; it does not need to be narrowed to one item. - Important handoff behavior: when telling Albert an item is ready for Shop Scout, do not only post a visible bot message into Shop Scout. Telegram group bot messages do not",
+      "recallCount": 5,
+      "dailyCount": 0,
+      "groundedCount": 0,
+      "totalScore": 2.2120328933000564,
+      "maxScore": 1,
+      "firstRecalledAt": "2026-05-22T02:30:30.780Z",
+      "lastRecalledAt": "2026-05-30T00:06:05.408Z",
+      "queryHashes": [
+        "a1fb3c1cf7f6",
+        "421ccac108e0",
+        "f2df0017cbf1",
+        "05aa7a6b9a1a",
+        "619e741f9c0e"
+      ],
+      "recallDays": [
+        "2026-05-22",
+        "2026-05-26",
+        "2026-05-29",
+        "2026-05-30"
+      ],
+      "conceptTags": [
+        "topic/chat",
+        "style/home",
+        "taste-heavy",
+        "shop",
+        "scout",
+        "shopping",
+        "handoff",
+        "telegram"
+      ]
+    },
+    "memory:memory/2026-05-22.md:1:18": {
+      "key": "memory:memory/2026-05-22.md:1:18",
+      "path": "memory/2026-05-22.md",
+      "startLine": 1,
+      "endLine": 18,
+      "source": "memory",
+      "snippet": "# 2026-05-22 ## The Watchlist Desk media management - North of North was present in Sonarr and downloaded: season 1 has 8/8 episode files under `/mnt/media/TVShows/North of North`. - Jellyfin had indexed the folder but misidentified the series as `North of 60`, so searching for `North of North` returned nothing. - Corrected Jellyfin metadata for item `9cef782e6252de4c0d338b23ad8ac2aa` to North of North with TVDB `447569`, TMDB `249023`, IMDb `tt27370649`; Jellyfin search now returns the correct title. ## OpenClaw handoff behavior - Albert noticed Closet Counsel to Shop Scout handoffs were not working unless he manually copied the brief and mentioned the bot. - Diagnosis: the chat targets",
+      "recallCount": 6,
+      "dailyCount": 0,
+      "groundedCount": 0,
+      "totalScore": 3.190612781047821,
+      "maxScore": 1,
+      "firstRecalledAt": "2026-05-22T02:30:30.780Z",
+      "lastRecalledAt": "2026-05-30T00:06:05.408Z",
+      "queryHashes": [
+        "a1fb3c1cf7f6",
+        "62ea58863780",
+        "421ccac108e0",
+        "482f495416bf",
+        "875e63482666",
+        "619e741f9c0e"
+      ],
+      "recallDays": [
+        "2026-05-22",
+        "2026-05-26",
+        "2026-05-27",
+        "2026-05-29",
+        "2026-05-30"
+      ],
+      "conceptTags": [
+        "8/8",
+        "mnt/media/tvshows/north",
+        "watchlist",
+        "desk",
+        "media",
+        "management",
+        "north",
+        "was"
+      ]
+    },
+    "memory:memory/2026-05-22.md:13:23": {
+      "key": "memory:memory/2026-05-22.md:13:23",
+      "path": "memory/2026-05-22.md",
+      "startLine": 13,
+      "endLine": 23,
+      "source": "memory",
+      "snippet": "- Rule: when a handoff is approved or clearly implied, invoke the destination session with sessions_send so work actually starts. For Shop Scout use session key agent:main:telegram:group:-5138833184; visible Telegram target is -5138833184. ## Phase 1 route test - Albert had already forwarded group messages many times; do not ask for group IDs again. - memory/openclaw-phase1.json has needsAlbert: [] and mapped Telegram targets for Haus Party, Closet Counsel, The Watchlist Desk, Shop Scout, and OpenClaw Ops. - Fixed stale HEARTBEAT.md wording that still asked Albert to forward group/topic targets. - Added explicit requireMention: true Telegram group entries in gateway config for known Phase",
+      "recallCount": 7,
+      "dailyCount": 0,
+      "groundedCount": 0,
+      "totalScore": 4.000755697488786,
+      "maxScore": 1,
+      "firstRecalledAt": "2026-05-22T02:30:30.780Z",
+      "lastRecalledAt": "2026-05-30T00:01:25.457Z",
+      "queryHashes": [
+        "a1fb3c1cf7f6",
+        "62ea58863780",
+        "41f6bb823886",
+        "421ccac108e0",
+        "482f495416bf",
+        "f2df0017cbf1",
+        "05aa7a6b9a1a"
+      ],
+      "recallDays": [
+        "2026-05-22",
+        "2026-05-23",
+        "2026-05-26",
+        "2026-05-27",
+        "2026-05-29",
+        "2026-05-30"
+      ],
+      "conceptTags": [
+        "gateway",
+        "sessions-send",
+        "memory/openclaw-phase1.json",
+        "heartbeat.md",
+        "group/topic",
+        "rule",
+        "when",
+        "handoff"
+      ]
+    },
+    "memory:memory/2026-05-21.md:22:33": {
+      "key": "memory:memory/2026-05-21.md:22:33",
+      "path": "memory/2026-05-21.md",
+      "startLine": 22,
+      "endLine": 33,
+      "source": "memory",
+      "snippet": "- For non-brand-specific items such as \"light blue dress shirt,\" create a category watch rather than an exact SKU watch. Evaluate fabric/construction for price, reputable retailer and returns, fit availability, non-final-sale status unless confident, meaningful discount versus quality tier, and avoid vague blends, missing garment measurements, or suspicious reviews. ## The Watchlist desk media management - The Watchlist desk maps to the Media topic/session for media management. - The Watchlist Desk Telegram group id from GetIDsBot: -5002908918; title: The Watchlist Desk; type: group. - Albert kicked off the Sonarr backlog search for The Good Wife. Sonarr sent S01E01 through at least S01E17",
+      "recallCount": 1,
+      "dailyCount": 0,
+      "groundedCount": 0,
+      "totalScore": 1,
+      "maxScore": 1,
+      "firstRecalledAt": "2026-05-22T02:30:30.780Z",
+      "lastRecalledAt": "2026-05-22T02:30:30.780Z",
+      "queryHashes": [
+        "a1fb3c1cf7f6"
+      ],
+      "recallDays": [
+        "2026-05-22"
+      ],
+      "conceptTags": [
+        "non-brand-specific",
+        "fabric/construction",
+        "non-final-sale",
+        "topic/session",
+        "non",
+        "brand",
+        "specific",
+        "items"
+      ]
+    },
+    "memory:memory/2026-05-21.md:33:41": {
+      "key": "memory:memory/2026-05-21.md:33:41",
+      "path": "memory/2026-05-21.md",
+      "startLine": 33,
+      "endLine": 41,
+      "source": "memory",
+      "snippet": "- Closet Counsel shopping follow-up finds: strongest shirt candidates were Ledbury Journey Flex blue solid and white Journey Flex; alternate light blue shirt was Mizzen+Main Leeward light blue check. Gray blazer front-runner was Johnston & Murphy XC Flex Pinnacle Knit Blazer in Gray Twill; Faherty Inlet Knit Blazer in Medium Grey Melange was a softer, more casual backup. - Closet Counsel value pass: approved Charles Tyrwhitt non-iron twill sky blue, stretch Greenwich light blue, and white twill as sensible value shirt options around promo pricing. Haggar Premium Stretch Windowpane Sport Coat in Medium Grey is a tentative try-only-if-easy-returns compromise; reject Haggar Large Plaid Windowpa",
+      "recallCount": 3,
+      "dailyCount": 0,
+      "groundedCount": 0,
+      "totalScore": 2.2683309078216554,
+      "maxScore": 1,
+      "firstRecalledAt": "2026-05-22T02:30:30.780Z",
+      "lastRecalledAt": "2026-05-29T00:01:14.342Z",
+      "queryHashes": [
+        "a1fb3c1cf7f6",
+        "62ea58863780",
+        "875e63482666"
+      ],
+      "recallDays": [
+        "2026-05-22",
+        "2026-05-29"
+      ],
+      "conceptTags": [
+        "backup",
+        "follow-up",
+        "front-runner",
+        "non-iron",
+        "try-only-if-easy-returns",
+        "closet",
+        "counsel",
+        "shopping"
+      ]
+    },
+    "memory:memory/2026-05-22.md:23:32": {
+      "key": "memory:memory/2026-05-22.md:23:32",
+      "path": "memory/2026-05-22.md",
+      "startLine": 23,
+      "endLine": 32,
+      "source": "memory",
+      "snippet": "- Shop Scout result: inbound human messages do wake the real group session agent:main:telegram:group:-5138833184. The route wake test produced message 589, Albert's reply \"So was this seen and considered?\" produced message 599, and his explicit mention with the full blazer brief produced corrected research message 608. - The observed failure was not that Shop Scout cannot wake. The failure was handoff semantics: a bot-visible post into Shop Scout (message 586) did not itself start shopping research, and a vague human follow-up caused a meta answer. For handoffs, use sessions_send to the destination group session with the full task brief, or ensure the human mention contains the full task. #",
+      "recallCount": 3,
+      "dailyCount": 0,
+      "groundedCount": 0,
+      "totalScore": 0.7201600492000579,
+      "maxScore": 0.2708242058753967,
+      "firstRecalledAt": "2026-05-26T17:33:45.049Z",
+      "lastRecalledAt": "2026-05-30T00:06:05.408Z",
+      "queryHashes": [
+        "421ccac108e0",
+        "875e63482666",
+        "619e741f9c0e"
+      ],
+      "recallDays": [
+        "2026-05-26",
+        "2026-05-29",
+        "2026-05-30"
+      ],
+      "conceptTags": [
+        "bot-visible",
+        "follow-up",
+        "sessions-send",
+        "shop",
+        "scout",
+        "result",
+        "inbound",
+        "human"
+      ]
+    },
+    "memory:memory/2026-05-22.md:29:34": {
+      "key": "memory:memory/2026-05-22.md:29:34",
+      "path": "memory/2026-05-22.md",
+      "startLine": 29,
+      "endLine": 34,
+      "source": "memory",
+      "snippet": "- Created `shopping/article-rugs-watch.md` and a recurring cron watch for Haus Party's rug targets. The active rug watch is limited to `8x10` size only: `Article Clyde 8x10` and `Article Clem 8x10`, each with a `$699` regular-price baseline. Stay silent unless a verified sale, code, or cashback creates a real discount. ## Group-chat caution - In shared Telegram groups, do not infer the target brief from unrelated quoted cron context. A mistaken response reviewed the Mac watch brief when Albert actually meant a Haus Party rug brief. If the referenced brief is not clearly present in recent visible context, ask for the exact message or file instead of guessing.",
+      "recallCount": 3,
+      "dailyCount": 0,
+      "groundedCount": 0,
+      "totalScore": 0.9170893520116806,
+      "maxScore": 0.39137567579746246,
+      "firstRecalledAt": "2026-05-26T17:33:45.049Z",
+      "lastRecalledAt": "2026-05-30T00:06:05.408Z",
+      "queryHashes": [
+        "421ccac108e0",
+        "05aa7a6b9a1a",
+        "619e741f9c0e"
+      ],
+      "recallDays": [
+        "2026-05-26",
+        "2026-05-30"
+      ],
+      "conceptTags": [
+        "shopping/article-rugs-watch.md",
+        "regular-price",
+        "group-chat",
+        "created",
+        "shopping",
+        "article",
+        "rugs",
+        "watch.md"
+      ]
+    },
+    "memory:memory/2026-05-27.md:1:11": {
+      "key": "memory:memory/2026-05-27.md:1:11",
+      "path": "memory/2026-05-27.md",
+      "startLine": 1,
+      "endLine": 11,
+      "source": "memory",
+      "snippet": "# 2026-05-27 ## Parenting topic setup - Added the Telegram group `child-minder` as a maintained OpenClaw topic mapping. - Session key: `agent:main:telegram:group:-5118502221`. - Purpose: child rearing research, planning, and organization for Albert's kids. - Chosen topic name: `Kinder Lab`. - Note: internal OpenClaw topic name is now `Kinder Lab`; Telegram chat title remains `child-minder` unless Albert renames the actual group. - Albert later renamed the actual Telegram group to `Kinder Lab`, and the stored mapping was updated to match.",
+      "recallCount": 6,
+      "dailyCount": 0,
+      "groundedCount": 0,
+      "totalScore": 2.096359312534332,
+      "maxScore": 0.44252402186393736,
+      "firstRecalledAt": "2026-05-29T00:01:14.342Z",
+      "lastRecalledAt": "2026-05-30T00:06:05.408Z",
+      "queryHashes": [
+        "875e63482666",
+        "f2df0017cbf1",
+        "efc96b9faabf",
+        "3f89d0b1747e",
+        "05aa7a6b9a1a",
+        "619e741f9c0e"
+      ],
+      "recallDays": [
+        "2026-05-29",
+        "2026-05-30"
+      ],
+      "conceptTags": [
+        "child-minder",
+        "parenting",
+        "topic",
+        "setup",
+        "added",
+        "telegram",
+        "group",
+        "child"
+      ]
+    },
+    "memory:memory/2026-05-28.md:1:15": {
+      "key": "memory:memory/2026-05-28.md:1:15",
+      "path": "memory/2026-05-28.md",
+      "startLine": 1,
+      "endLine": 15,
+      "source": "memory",
+      "snippet": "# 2026-05-28 ## Kinder Lab family context - Albert shared baseline parenting context for Kinder Lab. - Daughter: a few weeks shy of age 5; artistic; likes being in control; pickier with food; does not like being rushed; has eczema, possibly allergy-related; prefers soft/adaptive clothing and dislikes scratchy fabrics/seams. - Son: turned 3 in April 2026; strong sense of what he wants; likes doing things on his own; can break down when upset and needs recovery time. - Both kids attend daycare. Daughter graduated VPK and will start kindergarten at assigned school in August 2026. - Parenting approach: encourages independence and offers variety in activities and food. Albert is firmer; husband",
+      "recallCount": 1,
+      "dailyCount": 0,
+      "groundedCount": 0,
+      "totalScore": 0.3779367625713348,
+      "maxScore": 0.3779367625713348,
+      "firstRecalledAt": "2026-05-29T10:37:52.125Z",
+      "lastRecalledAt": "2026-05-29T10:37:52.125Z",
+      "queryHashes": [
+        "3f89d0b1747e"
+      ],
+      "recallDays": [
+        "2026-05-29"
+      ],
+      "conceptTags": [
+        "allergy-related",
+        "soft/adaptive",
+        "fabrics/seams",
+        "kinder",
+        "lab",
+        "family",
+        "context",
+        "albert"
+      ]
+    },
+    "memory:memory/2026-05-29.md:1:14": {
+      "key": "memory:memory/2026-05-29.md:1:14",
+      "path": "memory/2026-05-29.md",
+      "startLine": 1,
+      "endLine": 14,
+      "source": "memory",
+      "snippet": "# 2026-05-29 ## Kinder Lab - Daycare constraint: Crocs are not allowed at daycare, so do not recommend Crocs as primary shoe options for daycare use in Kinder Lab shopping briefs. ## Portfolio Tracker - The likely tracker project is `openclaw-trader`; `portfolio_tracker.py` runs successfully and writes `data/latest_report.json`. Current maturity is early: it still depends on static JSON inputs and manual-review placeholders such as `BRK_BERKSHIRE_UNVERIFIED` and `STUB`. - Albert clarified the portfolio objective: first cover AI/runtime and hardware costs, but leave room to exceed that. Treat self-sustaining costs as the floor goal, with disciplined upside beyond that. - Current portfolio",
+      "recallCount": 1,
+      "dailyCount": 0,
+      "groundedCount": 0,
+      "totalScore": 0.3176332712173462,
+      "maxScore": 0.3176332712173462,
+      "firstRecalledAt": "2026-05-30T00:06:05.408Z",
+      "lastRecalledAt": "2026-05-30T00:06:05.408Z",
+      "queryHashes": [
+        "619e741f9c0e"
+      ],
+      "recallDays": [
+        "2026-05-30"
+      ],
+      "conceptTags": [
+        "openclaw-trader",
+        "portfolio-tracker.py",
+        "data/latest-report.json",
+        "manual-review",
+        "brk-berkshire-unverified",
+        "ai/runtime",
+        "self-sustaining",
+        "kinder"
+      ]
+    },
+    "memory:memory/2026-05-29.md:13:22": {
+      "key": "memory:memory/2026-05-29.md:13:22",
+      "path": "memory/2026-05-29.md",
+      "startLine": 13,
+      "endLine": 22,
+      "source": "memory",
+      "snippet": "- Tracker guidance at this snapshot: `GOOGL` was about `12.26%` versus a `7%` cap, cash was about `13.25%` and already inside the `10-15%` target band, and any buys should prefer consolidation into `VOO` rather than adding new fragments. - On 2026-05-29, Albert executed the first half of the planned `GOOGL` trim: about `$950` sold, specifically `2.47408` shares at `$383.98` around `9:49 AM`. - Screenshots are acceptable for current tracker updates, but the better direction is read-only app/integration access for holdings and balances while keeping actual trade execution manual. - Recommended monitoring cadence for the portfolio system: current public info on demand, daily news scans, weekly",
+      "recallCount": 1,
+      "dailyCount": 0,
+      "groundedCount": 0,
+      "totalScore": 0.2592915654182434,
+      "maxScore": 0.2592915654182434,
+      "firstRecalledAt": "2026-05-30T00:06:05.408Z",
+      "lastRecalledAt": "2026-05-30T00:06:05.408Z",
+      "queryHashes": [
+        "619e741f9c0e"
+      ],
+      "recallDays": [
+        "2026-05-30"
+      ],
+      "conceptTags": [
+        "12.26",
+        "13.25",
+        "10-15",
+        "2.47408",
+        "383.98",
+        "read-only",
+        "app/integration",
+        "tracker"
+      ]
+    },
+    "memory:memory/2026-05-29.md:21:26": {
+      "key": "memory:memory/2026-05-29.md:21:26",
+      "path": "memory/2026-05-29.md",
+      "startLine": 21,
+      "endLine": 26,
+      "source": "memory",
+      "snippet": "- For cloud vs hardware, the sequence is: tighten workflow and review cadence first, raise cloud usage tier if limits are real, measure value, then revisit hardware based on demonstrated demand rather than hope. - A `Mac mini M4 Pro with 48GB` is credible for a meaningful local role in a hybrid setup, but not a full replacement for frontier cloud reasoning. - A materially stronger target emerged: Apple Certified Refurbished `Mac Studio M4 Max` with `128GB` unified memory and `512GB` SSD at about `$2,969` before tax. If the practical ceiling is around `$3k`, this is a much stronger local-capability target than a near-priced smaller machine. - The refurb `Mac Studio` is now the concrete machin",
+      "recallCount": 2,
+      "dailyCount": 0,
+      "groundedCount": 0,
+      "totalScore": 0.8763785570859908,
+      "maxScore": 0.46656126677989956,
+      "firstRecalledAt": "2026-05-30T18:04:34.843Z",
+      "lastRecalledAt": "2026-05-30T19:35:06.967Z",
+      "queryHashes": [
+        "7cc4c5daeeeb",
+        "f9b63e18452c"
+      ],
+      "recallDays": [
+        "2026-05-30"
+      ],
+      "conceptTags": [
+        "local-capability",
+        "near-priced",
+        "cloud",
+        "hardware",
+        "sequence",
+        "tighten",
+        "workflow",
+        "review"
+      ]
+    }
+  }
+}

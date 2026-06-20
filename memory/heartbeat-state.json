@@ -1,0 +1,8 @@
+{
+  "lastChecks": {
+    "openclaw_ops": 1781872802
+  },
+  "lastHeartbeatAt": 1781872802,
+  "lastOutcome": "no_change",
+  "lastNote": "Heartbeat stayed quiet because the last OpenClaw ops check is still within the 8-hour window."
+}
